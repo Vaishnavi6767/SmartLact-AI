@@ -1,6 +1,28 @@
-node_modules/
+# Environment variables
 .env
+.env.*
+
+# Allow example environment file
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+
+# Build files
 dist/
 build/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system files
 .DS_Store
-*.log
+Thumbs.db
