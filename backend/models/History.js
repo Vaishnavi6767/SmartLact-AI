@@ -11,22 +11,10 @@ const HistorySchema = new mongoose.Schema({
     required: true
   },
   prediction: {
-    type: String,
+    type: String, // VeryLow, Low, Med, High
     default: 'Pending'
   },
   confidence: {
-    type: Number,
-    default: 0
-  },
-  mastitisRisk: {
-    type: Boolean,
-    default: false
-  },
-  mastitisConfidence: {
-    type: Number,
-    default: 0
-  },
-  dmyEstimate: {
     type: Number,
     default: 0
   },
